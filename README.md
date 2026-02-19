@@ -1,2 +1,6 @@
 # Reto5
-reto numero 5 de fernanda pons
+<<<<<<< HEAD
+(contenido del repositorio remoto)
+=======
+(contenido de tu archivo local)
+>>>>>>> guardar cambios locales antes de pull
